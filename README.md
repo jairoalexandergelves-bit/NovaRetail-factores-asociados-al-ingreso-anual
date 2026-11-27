@@ -25,7 +25,7 @@ Los clientes con más compras mensuales tienden a generar más ingreso anual con
 
 La asociación entre visitas e ingreso es positiva y moderada de (0,34), con dispersión visible en el diagrama. No podemos afirmar que aumentar las visitas eleve el ingreso. Implicación: evaluar con un experimento las acciones para atraer visitas.
 
-4. La publicidad se asocia débilmente con el ingreso
+3. La publicidad se asocia débilmente con el ingreso
 
 A mayor gasto en publicidad dirigida, el ingreso tiende a ser ligeramente mayor (0,20). Este resultado no demuestra que la publicidad genere ingreso ni que sea rentable. Implicación: medir su efecto antes de ampliar el presupuesto.
 
